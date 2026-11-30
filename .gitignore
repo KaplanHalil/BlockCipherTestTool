@@ -1,0 +1,7 @@
+
+# Build artifacts / editor files (may contain local paths)
+__pycache__/
+*.pyc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
